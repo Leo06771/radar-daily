@@ -1,30 +1,243 @@
 {
   "kind": "radar",
-  "asOf": "2026-11-28",
-  "window": "近一月，重点近一周，截至2026-11-28（云端零Key自动版）",
+  "asOf": "2026-11-29",
+  "window": "近一月，重点近一周，截至2026-11-29（云端零Key自动版）",
   "topTopics": [
     {
       "dim": "一级宏观",
-      "title": "央行完善贷款罚息规则：从“加收30%—5",
-      "note": "货币流动性方向，关注银行，可做联合运营专题（云端自动归纳）"
+      "title": "下周重磅日程：美非农、黄仁勋听证会、特斯",
+      "note": "宏观经济数据方向，关注AI、银行，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "二级产业",
-      "title": "监管部门约谈15家电动自行车企业 要求妥",
-      "note": "行业监管调整方向，关注消费，可做联合运营专题（云端自动归纳）"
+      "title": "花旗记错了“350亿美元”",
+      "note": "行业监管调整方向，关注全市场，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "三级资金面",
-      "title": "金属大反攻！伦铜创九个月最大日涨，纽银涨",
-      "note": "盘面快讯方向，关注AI、黄金，可做联合运营专题（云端自动归纳）"
+      "title": "港交所决定取消恒大汽车上市地位",
+      "note": "盘面快讯方向，关注汽车，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "四级个股龙头",
-      "title": "零跑徐军：新能源车市趋于成熟 车企需加快",
-      "note": "月度经营数据方向，关注新能源、消费、汽车，可做联合运营专题（云端自动归纳）"
+      "title": "爆仓后依旧是焦点！“AI股神”第五封投资",
+      "note": "业绩预告与暴雷方向，关注AI、存储、算力，可做联合运营专题（云端自动归纳）"
     }
   ],
   "events": [
+    {
+      "date": "11-29",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "业绩预告与暴雷",
+      "priority": "高",
+      "title": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthrop…",
+      "url": "https://wallstreetcn.com/articles/3786923",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "AI、存储、算力",
+      "source": "华尔街见闻（11-29）"
+    },
+    {
+      "date": "11-29",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "宏观经济数据",
+      "priority": "高",
+      "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
+      "url": "https://wallstreetcn.com/articles/3786921",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI、银行",
+      "source": "华尔街见闻（11-29）"
+    },
+    {
+      "date": "11-29",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "美国AI数据中心建设热潮加剧全美建筑劳动力紧张局面",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588364.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI",
+      "source": "cnBeta（11-29）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "宏观经济数据",
+      "priority": "中",
+      "title": "中国SAF出口欧盟遭贸易调查 生物燃料争端再升级｜出海·能源",
+      "url": "https://companies.caixin.com/2026-11-28/102509719.html",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "财新·最新(镜像)（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业周期拐点",
+      "priority": "低",
+      "title": "盖茨警告：开放权重AI或引发网络攻击浪潮 呼吁美国政府决定是否放行",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588354.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "人工智能、AI、银行",
+      "source": "cnBeta（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "业绩预告与暴雷",
+      "priority": "中",
+      "title": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票",
+      "url": "https://wallstreetcn.com/articles/3786916",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "三级资金面",
+      "subDim": "盘面快讯",
+      "priority": "中",
+      "title": "港交所决定取消恒大汽车上市地位",
+      "url": "https://www.caixin.com/2026-11-28/102509672.html",
+      "productLines": [
+        "指数增强"
+      ],
+      "sectors": "汽车",
+      "source": "财新·最新(镜像)（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "宏观经济数据",
+      "priority": "高",
+      "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？",
+      "url": "https://wallstreetcn.com/articles/3786914",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "月度经营数据",
+      "priority": "中",
+      "title": "在华销量承压 德系豪华车企加快新一轮产品投放",
+      "url": "https://www.caixin.com/2026-11-28/102509666.html",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "新能源、汽车",
+      "source": "财新·最新(镜像)（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复",
+      "url": "https://wallstreetcn.com/articles/3786912",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "航运",
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "高",
+      "title": "40%！美国家庭股票敞口创历史新高，AI暴跌之际仍在疯狂买入",
+      "url": "https://wallstreetcn.com/articles/3786910",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI、银行",
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "业绩预告与暴雷",
+      "priority": "低",
+      "title": "付费让Claude训练AI，结果研究越做越差？Anthropic被曝秘密限制模型能力，开发者怒了",
+      "url": "https://wallstreetcn.com/articles/3786909",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "AI、算力",
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业监管调整",
+      "priority": "中",
+      "title": "花旗记错了“350亿美元”",
+      "url": "https://wallstreetcn.com/articles/3786908",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业监管调整",
+      "priority": "低",
+      "title": "SpaceX百万数据中心卫星获FCC批准 但“绕日停放”报废方案仍被搁置",
+      "url": "https://www.cnbeta.com.tw/articles/science/1588328.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "通信",
+      "source": "cnBeta（11-28）"
+    },
     {
       "date": "11-28",
       "region": "国内",
@@ -60,46 +273,139 @@
       "date": "11-28",
       "region": "国外",
       "timeBucket": "近一周",
+      "dim": "三级资金面",
+      "subDim": "机构持仓与险资",
+      "priority": "低",
+      "title": "“AI股神”高喊抄底：AI实验室2027年底年化收入或突破万亿美元，Anthropic被严重低估，机器人ChatGP…",
+      "url": "https://wallstreetcn.com/articles/3786904",
+      "productLines": [
+        "指数增强"
+      ],
+      "sectors": "AI、机器人",
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
       "dim": "一级宏观",
       "subDim": "全球重大地缘",
       "priority": "中",
-      "title": "【周刊提前读】深度：特朗普力挺黄仁勋 AI产业链调整才刚开始",
-      "url": "https://database.caixin.com/2026-11-28/102509487.html",
+      "title": "AI交易强势反弹 纳指涨超2% Anthropic涨近11%",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588296.htm",
       "productLines": [
         "通用"
       ],
       "sectors": "AI",
-      "source": "财新·最新(镜像)（11-28）"
-    },
-    {
-      "date": "11-28",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "高",
-      "title": "央行完善贷款罚息规则：从“加收30%—50%”改为“协商确定”",
-      "url": "https://finance.caixin.com/2026-11-28/102509472.html",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "银行",
-      "source": "财新·最新(镜像)（11-28）"
+      "source": "cnBeta（11-28）"
     },
     {
       "date": "11-28",
       "region": "国内",
       "timeBucket": "近一周",
       "dim": "四级个股龙头",
-      "subDim": "月度经营数据",
+      "subDim": "龙头产品发布",
       "priority": "中",
-      "title": "财新闻｜金价大跌，六福集团半年赚6亿，但“一口价”首饰销量下降5.3%",
-      "url": "https://mini.caixin.com/2026-11-28/102509471.html",
+      "title": "恒大汽车被取消上市地位：最快12月14日摘牌",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588280.htm",
       "productLines": [
         "主动权益"
       ],
+      "sectors": "汽车",
+      "source": "cnBeta（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业周期拐点",
+      "priority": "中",
+      "title": "Claude被指蓄意破坏AI研究",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588278.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "AI",
+      "source": "cnBeta（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "被印度追税12亿美元 大众把奔驰、宝马、起亚写进法庭文件",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588276.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "汽车",
+      "source": "cnBeta（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业周期拐点",
+      "priority": "中",
+      "title": "摩根大通驳斥“半导体周期见顶论”：四大指标均未发出预警  ，市场悲观过头了！",
+      "url": "https://wallstreetcn.com/articles/3786896",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "半导体",
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "标普下调法国评级展望至负面：经济衰退、赤字高企、政局动荡三座大山压顶",
+      "url": "https://wallstreetcn.com/articles/3786903",
+      "productLines": [
+        "通用"
+      ],
       "sectors": "全市场",
-      "source": "财新·最新(镜像)（11-28）"
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "三级资金面",
+      "subDim": "北向与两融",
+      "priority": "中",
+      "title": "个人养老金四周年调查：账户缴存仍冷、外围通道渐开",
+      "url": "https://wallstreetcn.com/articles/3786901",
+      "productLines": [
+        "指数增强"
+      ],
+      "sectors": "保险",
+      "source": "华尔街见闻（11-28）"
+    },
+    {
+      "date": "11-28",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业监管调整",
+      "priority": "中",
+      "title": "赶在民主党州长上任前，得州紧急“解冻”1800多个数据中心项目，开发商争分夺秒抢许可",
+      "url": "https://wallstreetcn.com/articles/3786900",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（11-28）"
     },
     {
       "date": "11-28",
@@ -313,66 +619,6 @@
       "source": "华尔街见闻（11-28）"
     },
     {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "月度经营数据",
-      "priority": "中",
-      "title": "广汽埃安个人用户销量占比突破八成 淡化“网约车”标签",
-      "url": "https://www.caixin.com/2026-11-27/102509456.html",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "新能源、消费、汽车",
-      "source": "财新·最新(镜像)（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "高",
-      "title": "视线｜从花游运动员到欧洲央行行长 拉加德期待新角色",
-      "url": "https://photos.caixin.com/2026-11-27/102509405.html",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "高",
-      "title": "大额存单认购门槛减半：个人10万元、机构500万元",
-      "url": "https://finance.caixin.com/2026-11-27/102509400.html",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "银行",
-      "source": "财新·最新(镜像)（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "华润置地总裁徐荣近期被带走 履新不到两年即辞任",
-      "url": "https://www.caixin.com/2026-11-27/102509396.html",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（11-27）"
-    },
-    {
       "date": "11-28",
       "region": "国外",
       "timeBucket": "近一周",
@@ -387,249 +633,6 @@
       ],
       "sectors": "AI、芯片、云计算",
       "source": "cnBeta（11-28）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "美团外卖业务现拐点 收入超预期、利润同比转正",
-      "url": "https://www.caixin.com/2026-11-27/102509392.html",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（11-27）"
-    },
-    {
-      "date": "11-28",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "龙头产品发布",
-      "priority": "中",
-      "title": "华为预告其高带宽内存设计可超越三星、SK海力士与美光 但实际验证仍待时日",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588246.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "芯片",
-      "source": "cnBeta（11-28）"
-    },
-    {
-      "date": "11-28",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业监管调整",
-      "priority": "中",
-      "title": "智利拟对苹果开出约8000万美元罚单 要求开放iOS应用生态",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588238.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "全市场",
-      "source": "cnBeta（11-28）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "低",
-      "title": "抢合资豪华车的老客户，启境打起服务战",
-      "url": "https://wallstreetcn.com/articles/3786868",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "消费",
-      "source": "华尔街见闻（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "发行与交易规则",
-      "priority": "中",
-      "title": "阿维塔要抢问界M9的生意",
-      "url": "https://wallstreetcn.com/articles/3786867",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "汽车",
-      "source": "华尔街见闻（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业周期拐点",
-      "priority": "低",
-      "title": "世界黄金协会与投资机构共议黄金：利率定价回归，信用逻辑仍在",
-      "url": "https://wallstreetcn.com/articles/3786863",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "黄金",
-      "source": "华尔街见闻（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "产业重磅事件",
-      "priority": "中",
-      "title": "iPhone 18量产再度推迟 苹果新机上市前备货时间承压",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588236.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "全市场",
-      "source": "cnBeta（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "美团电话会：王兴复盘美团优选“重大错误” ，外卖竞争迎来拐点、四季度UE将明显改善，明年AI资本开支将下降",
-      "url": "https://wallstreetcn.com/articles/3786861",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "AI",
-      "source": "华尔街见闻（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "全球重大地缘",
-      "priority": "中",
-      "title": "报道：美国曾敦促委内瑞拉和伊拉克退出OPEC",
-      "url": "https://wallstreetcn.com/articles/3786844",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "高",
-      "title": "“做好准备”！英国人疯狂囤现金：五周额外提取7亿英镑，创2009年金融危机以来次高",
-      "url": "https://wallstreetcn.com/articles/3786856",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "美团单季赚21亿元，增长向零售和海外延伸",
-      "url": "https://wallstreetcn.com/articles/3786857",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "顶层政策规划",
-      "priority": "高",
-      "title": "罕见“三个首次”！国常会“稳市”大招，机构解读来了！",
-      "url": "https://wallstreetcn.com/articles/3786850",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "月度经营数据",
-      "priority": "中",
-      "title": "魏建军回应长城汽车销量排名第九 批资本裹挟与财务造假",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588192.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "宏观经济数据",
-      "priority": "中",
-      "title": "英国与欧盟达成脱欧后新贸易协议 将每年缴纳数千万英镑费用并与欧盟法规保持动态一致",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588184.htm",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "cnBeta（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "外卖大战降温，美团Q3营收同比增长21.6%超预期，营业利润连续两个季度盈利，核心业务扭亏为盈 | 财报见闻",
-      "url": "https://wallstreetcn.com/articles/3786845",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（11-27）"
-    },
-    {
-      "date": "11-27",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "高",
-      "title": "国常会“稳市”！AH股午后暴拉：创业板狂飙11%，20CM涨停潮席卷，恒科指涨6%，半导体、光模块飙涨",
-      "url": "https://wallstreetcn.com/articles/3786820",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "AI、半导体、芯片、算力",
-      "source": "华尔街见闻（11-27）"
     }
   ]
 }
