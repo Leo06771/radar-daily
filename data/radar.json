@@ -1,30 +1,395 @@
 {
   "kind": "radar",
-  "asOf": "2026-12-05",
-  "window": "近一月，重点近一周，截至2026-12-05（云端零Key自动版）",
+  "asOf": "2026-12-06",
+  "window": "近一月，重点近一周，截至2026-12-06（云端零Key自动版）",
   "topTopics": [
     {
       "dim": "一级宏观",
-      "title": "非农数据意外爆冷，Yardeni放弃美联",
-      "note": "全球重大地缘方向，关注全市场，可做联合运营专题（云端自动归纳）"
+      "title": "下周重磅日程：美联储决议、美政府停摆倒计",
+      "note": "货币流动性方向，关注全市场，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "二级产业",
-      "title": "印尼主权基金正考虑发熊猫债吸引中国资本",
-      "note": "产业重磅事件方向，关注全市场，可做联合运营专题（云端自动归纳）"
+      "title": "无人成功入侵比特币 但其市价因担忧密码学",
+      "note": "行业周期拐点方向，关注全市场，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "三级资金面",
-      "title": "铠侠计划回购最高25%公司股份，同步筹备",
-      "note": "机构持仓与险资方向，关注芯片、存储，可做联合运营专题（云端自动归纳）"
+      "title": "AI、量子计算发展速度超预期 渣打将20",
+      "note": "机构持仓与险资方向，关注人工智能、AI、银行、量子，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "四级个股龙头",
-      "title": "Anthropic和OpenAI料将面临",
-      "note": "业绩预告与暴雷方向，关注人工智能、AI，可做联合运营专题（云端自动归纳）"
+      "title": "OpenAI和Anthropic罕见联合",
+      "note": "业绩预告与暴雷方向，关注AI、量子，可做联合运营专题（云端自动归纳）"
     }
   ],
   "events": [
+    {
+      "date": "12-06",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "货币流动性",
+      "priority": "高",
+      "title": "下周重磅日程：美联储决议、美政府停摆倒计时、中国CPI与进出口",
+      "url": "https://wallstreetcn.com/articles/3787359",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（12-06）"
+    },
+    {
+      "date": "12-06",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "货币流动性",
+      "priority": "高",
+      "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
+      "url": "https://wallstreetcn.com/articles/3787443",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI",
+      "source": "华尔街见闻（12-06）"
+    },
+    {
+      "date": "12-06",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "业绩预告与暴雷",
+      "priority": "中",
+      "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
+      "url": "https://wallstreetcn.com/articles/3787441",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "AI、量子",
+      "source": "华尔街见闻（12-06）"
+    },
+    {
+      "date": "12-06",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业周期拐点",
+      "priority": "高",
+      "title": "无人成功入侵比特币 但其市价因担忧密码学已暴跌65%",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589488.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "全市场",
+      "source": "cnBeta（12-06）"
+    },
+    {
+      "date": "12-05",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "宏观经济数据",
+      "priority": "中",
+      "title": "隧道起火，该如何逃生？",
+      "url": "https://mini.caixin.com/2026-12-05/102512173.html",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "财新·最新(镜像)（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "并购重组",
+      "priority": "中",
+      "title": "豪威集团拟84亿元收购光芯片厂商 国内外半导体企业竞购光互连资产",
+      "url": "https://www.caixin.com/2026-12-05/102512167.html",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "半导体、芯片、银行",
+      "source": "财新·最新(镜像)（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业周期拐点",
+      "priority": "中",
+      "title": "Mozilla发布Llamafile 0.10.7 升级底层并初步引入Agentfile",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589472.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "人工智能",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "并购重组",
+      "priority": "中",
+      "title": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统",
+      "url": "https://wallstreetcn.com/articles/3787436",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "明年，超万亿美元“股东解禁”冲击美股",
+      "url": "https://wallstreetcn.com/articles/3787434",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "风向变了！全球养老金巨头正在加速撤离美国资产",
+      "url": "https://wallstreetcn.com/articles/3787433",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "货币流动性",
+      "priority": "高",
+      "title": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
+      "url": "https://wallstreetcn.com/articles/3787432",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "高",
+      "title": "华尔街押注“史诗级暴涨”明年重演，法兴大空头泼冷水：这不是1994，而是危险的1999！",
+      "url": "https://wallstreetcn.com/articles/3787431",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "银行",
+      "source": "华尔街见闻（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "产业重磅事件",
+      "priority": "中",
+      "title": "长鑫HBM3e内存终于量产 明年还有大惊喜",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589452.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "AI、芯片、存储",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "龙头产品发布",
+      "priority": "中",
+      "title": "830元拿下14核处理器 英特尔神U低价性能不输i7",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589450.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "全市场",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "产业重磅事件",
+      "priority": "中",
+      "title": "印尼电力投资将超千亿美元 输电线路建设难点待破解",
+      "url": "https://www.caixin.com/2026-12-05/102512025.html",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "电力",
+      "source": "财新·最新(镜像)（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "并购重组",
+      "priority": "中",
+      "title": "Game Informer向GameStop索回游戏珍藏库 称出售藏品是亵渎之举",
+      "url": "https://www.cnbeta.com.tw/articles/game/1589444.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "游戏",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "产业重磅事件",
+      "priority": "中",
+      "title": "台积电联手索尼造手机传感器 2029年量产",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589428.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "AI",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "特朗普称台积电将对美投资承诺增至3650亿美元",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589422.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "人工智能、芯片",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "三级资金面",
+      "subDim": "机构持仓与险资",
+      "priority": "中",
+      "title": "AI、量子计算发展速度超预期 渣打将2027至2030年比特币价格预期砍半",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589420.htm",
+      "productLines": [
+        "指数增强"
+      ],
+      "sectors": "人工智能、AI、银行、量子",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "英伟达推迟提交季度财报 并调查前销售高管与客户关系",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589408.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "芯片",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "台积电CEO魏哲家笑称每次会见美国总统都要追加1000亿美元投资",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589404.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "芯片",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "月度经营数据",
+      "priority": "中",
+      "title": "全球PC出货量预计将在2027年降至2.27亿台 创2005年以来最低水平",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589402.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "全市场",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "月度经营数据",
+      "priority": "中",
+      "title": "2026年第三季度显卡出货量下降9.9% AMD市场份额有所提升",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589400.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "消费",
+      "source": "cnBeta（12-05）"
+    },
+    {
+      "date": "12-05",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "业绩预告与暴雷",
+      "priority": "低",
+      "title": "P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？",
+      "url": "https://wallstreetcn.com/articles/3787425",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "人工智能、AI",
+      "source": "华尔街见闻（12-05）"
+    },
     {
       "date": "12-05",
       "region": "国内",
@@ -34,68 +399,6 @@
       "priority": "中",
       "title": "印尼主权基金正考虑发熊猫债吸引中国资本",
       "url": "https://finance.caixin.com/2026-12-05/102511966.html",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（12-05）"
-    },
-    {
-      "date": "12-05",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "机构持仓与险资",
-      "priority": "中",
-      "title": "【周刊提前读】上市公司控股私募基金退潮",
-      "url": "https://database.caixin.com/2026-12-05/102511951.html",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（12-05）"
-    },
-    {
-      "date": "12-05",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "中",
-      "title": "【周刊提前读】从“点心”到“主菜” 离岸人民币吸引更多国际投资者",
-      "url": "https://database.caixin.com/2026-12-05/102511949.html",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（12-05）"
-    },
-    {
-      "date": "12-05",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "顶层产业扶持政策",
-      "priority": "中",
-      "title": "【周刊提前读】破解招商难的盐城样本：从“拼补贴”到“拼绿电”",
-      "url": "https://database.caixin.com/2026-12-05/102511948.html",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（12-05）"
-    },
-    {
-      "date": "12-05",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "产业重磅事件",
-      "priority": "中",
-      "title": "全球头部铜矿商自由港CEO：与资源国利益绑定 提高矿业投资确定性",
-      "url": "https://www.caixin.com/2026-12-05/102511942.html",
       "productLines": [
         "主动权益",
         "指数增强"
@@ -331,309 +634,6 @@
       ],
       "sectors": "人工智能、AI",
       "source": "华尔街见闻（12-05）"
-    },
-    {
-      "date": "12-04",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "发行与交易规则",
-      "priority": "中",
-      "title": "内幕交易、“老鼠仓”怎么罚？证监会细化处罚规则",
-      "url": "https://finance.caixin.com/2026-12-04/102511921.html",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（12-04）"
-    },
-    {
-      "date": "12-05",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "宏观经济数据",
-      "priority": "高",
-      "title": "非农负增长未改下周加息预判、市场不再预期50基点加息！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
-      "url": "https://wallstreetcn.com/articles/3787400",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（12-05）"
-    },
-    {
-      "date": "12-05",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业监管调整",
-      "priority": "中",
-      "title": "上海政坛震荡波及科技融资 两家AI企业暂停赴港上市",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1589372.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "人工智能、AI",
-      "source": "cnBeta（12-05）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "全球重大地缘",
-      "priority": "高",
-      "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
-      "url": "https://wallstreetcn.com/articles/3787395",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "龙头产品发布",
-      "priority": "中",
-      "title": "农夫山泉发公告：钟睒睒捐100亿元股份建钱塘大学",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1589360.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "全市场",
-      "source": "cnBeta（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "宏观经济数据",
-      "priority": "低",
-      "title": "美国芯片出口新规再收紧 亚洲AI数据中心融资遭银行更严格审查",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1589348.htm",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "人工智能、AI、芯片、银行",
-      "source": "cnBeta（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "产业重磅事件",
-      "priority": "中",
-      "title": "赵长江从智界转赴iCAR：“这是一次并不轻松的选择”",
-      "url": "https://wallstreetcn.com/articles/3787393",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "汽车",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "车载AI的“供应链”里，多了一家券商",
-      "url": "https://wallstreetcn.com/articles/3787392",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "AI、券商",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "机构持仓与险资",
-      "priority": "中",
-      "title": "比特币“二哥”扛不住了！Metaplanet拟出售15%持仓，放弃10万枚囤币目标",
-      "url": "https://wallstreetcn.com/articles/3787389",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "全球重大地缘",
-      "priority": "中",
-      "title": "美股迈向23小时交易，华尔街却没那么热情",
-      "url": "https://wallstreetcn.com/articles/3787386",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "高",
-      "title": "12月加息已被充分定价，今晚非农将决定市场如何押注2027年",
-      "url": "https://wallstreetcn.com/articles/3787385",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业周期拐点",
-      "priority": "中",
-      "title": "美银下调2027年铜价预测4.1%，仍中期看好铜和铀",
-      "url": "https://wallstreetcn.com/articles/3787380",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "钢铁",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "全球重大地缘",
-      "priority": "中",
-      "title": "美股年末行情可期？Citadel复盘83年历史：标普10次遭遇10月、11月连跌，12月全部收涨",
-      "url": "https://wallstreetcn.com/articles/3787376",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "全球重大地缘",
-      "priority": "高",
-      "title": "摩根大通交易台维持战术谨慎：美股反弹会有，但还不会变成可持续上涨",
-      "url": "https://wallstreetcn.com/articles/3787371",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "AI",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "高",
-      "title": "“AI央行”的兜底不灵了？一笔31亿美元英伟达担保贷款停摆，银团分销了一个月仍未完成",
-      "url": "https://wallstreetcn.com/articles/3787374",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "AI、芯片",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "并购重组",
-      "priority": "中",
-      "title": "OpenAI基金会估值1670亿美元，超越盖茨基金会成美国最大慈善机构",
-      "url": "https://wallstreetcn.com/articles/3787366",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "人工智能、AI",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "盘面快讯",
-      "priority": "中",
-      "title": "A股全天放量调整，创业板跌超4%，白酒逆势大涨，算力硬件齐跌，恒科指跌超1%，MiniMax涨幅收窄至17%",
-      "url": "https://wallstreetcn.com/articles/3787338",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "AI、算力、白酒、银行",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "机构持仓与险资",
-      "priority": "高",
-      "title": "铠侠计划回购最高25%公司股份，同步筹备赴美上市",
-      "url": "https://wallstreetcn.com/articles/3787367",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "芯片、存储",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "宏观经济数据",
-      "priority": "中",
-      "title": "印度股市，拐点已现？",
-      "url": "https://wallstreetcn.com/articles/3787360",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "AI",
-      "source": "华尔街见闻（12-04）"
-    },
-    {
-      "date": "12-04",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "小包税费调整五个月：Temu、SHEIN、速卖通欧洲生意分化",
-      "url": "https://wallstreetcn.com/articles/3787365",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "消费",
-      "source": "华尔街见闻（12-04）"
     }
   ]
 }
