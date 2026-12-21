@@ -1,44 +1,443 @@
 {
   "kind": "radar",
-  "asOf": "2026-12-20",
-  "window": "近一月，重点近一周，截至2026-12-20（云端零Key自动版）",
+  "asOf": "2026-12-21",
+  "window": "近一月，重点近一周，截至2026-12-21（云端零Key自动版）",
   "topTopics": [
     {
       "dim": "一级宏观",
-      "title": "华尔街旧交易法则集体失灵！逢低买入股票、",
-      "note": "全球重大地缘方向，关注AI、黄金、消费，可做联合运营专题（云端自动归纳）"
+      "title": "华尔街见闻早餐FM-Radio | 20",
+      "note": "顶层政策规划方向，关注AI、机器人，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "二级产业",
-      "title": "《科学》评出年度十大突破和三大失范 中国",
+      "title": "Anthropic 研究封锁引发科技界集",
       "note": "产业重磅事件方向，关注AI，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "三级资金面",
-      "title": "王兴持续减持理想汽车：12个交易日套现1",
-      "note": "机构持仓与险资方向，关注汽车，可做联合运营专题（云端自动归纳）"
+      "title": "历史8轮复盘：A股市场底还有多远？",
+      "note": "盘面快讯方向，关注全市场，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "四级个股龙头",
-      "title": "吉利与沃尔沃汽车组建合资公司 将获其比利",
-      "note": "龙头产品发布方向，关注汽车，可做联合运营专题（云端自动归纳）"
+      "title": "SpaceX难以留住用户使用Grok",
+      "note": "并购重组方向，关注AI，可做联合运营专题（云端自动归纳）"
     }
   ],
   "events": [
     {
-      "date": "12-19",
+      "date": "12-21",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "货币流动性",
+      "priority": "中",
+      "title": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会",
+      "url": "https://wallstreetcn.com/articles/3788532",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI、游戏",
+      "source": "华尔街见闻（12-21）"
+    },
+    {
+      "date": "12-21",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
+      "url": "https://wallstreetcn.com/articles/3788540",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI、芯片、算力",
+      "source": "华尔街见闻（12-21）"
+    },
+    {
+      "date": "12-21",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "产业重磅事件",
+      "priority": "中",
+      "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
+      "url": "https://wallstreetcn.com/articles/3788548",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "AI",
+      "source": "华尔街见闻（12-21）"
+    },
+    {
+      "date": "12-21",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业监管调整",
+      "priority": "低",
+      "title": "Epic更新条款 禁止用《堡垒之夜》等游戏内容训练生成式AI",
+      "url": "https://www.cnbeta.com.tw/articles/game/1591738.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "人工智能、AI、游戏",
+      "source": "cnBeta（12-21）"
+    },
+    {
+      "date": "12-21",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业周期拐点",
+      "priority": "中",
+      "title": "纳德拉呼吁让防御者低成本用上先进AI 警告漏洞暴露快于修复",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591720.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "AI",
+      "source": "cnBeta（12-21）"
+    },
+    {
+      "date": "12-21",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业监管调整",
+      "priority": "中",
+      "title": "民调显示七成美国人担忧AI重大危机 多数认为联邦监管力度不足",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591718.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "AI",
+      "source": "cnBeta（12-21）"
+    },
+    {
+      "date": "12-21",
       "region": "国外",
       "timeBucket": "近一周",
       "dim": "四级个股龙头",
-      "subDim": "龙头产品发布",
+      "subDim": "并购重组",
       "priority": "中",
-      "title": "吉利与沃尔沃汽车组建合资公司 将获其比利时工厂75%股权",
-      "url": "https://www.caixin.com/2026-12-19/102517307.html",
+      "title": "SpaceX难以留住用户使用Grok",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591714.htm",
       "productLines": [
         "主动权益"
       ],
-      "sectors": "汽车",
-      "source": "财新·最新(镜像)（12-19）"
+      "sectors": "AI",
+      "source": "cnBeta（12-21）"
+    },
+    {
+      "date": "12-21",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "顶层政策规划",
+      "priority": "高",
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月21日",
+      "url": "https://wallstreetcn.com/articles/3788493",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI、机器人",
+      "source": "华尔街见闻（12-21）"
+    },
+    {
+      "date": "12-21",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "宏观经济数据",
+      "priority": "中",
+      "title": "美国参议院一致通过新一轮芯片出口管制法案",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591710.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "人工智能、芯片",
+      "source": "cnBeta（12-21）"
+    },
+    {
+      "date": "12-21",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "业绩预告与暴雷",
+      "priority": "低",
+      "title": "AMD板卡合作伙伴暂缓RX 9000系列涨价 调价或推迟至2027年1月",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591706.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "AI",
+      "source": "cnBeta（12-21）"
+    },
+    {
+      "date": "12-21",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "伊朗宣布禁止《GTA 6》在境内销售和发行",
+      "url": "https://www.cnbeta.com.tw/articles/game/1591696.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "游戏",
+      "source": "cnBeta（12-21）"
+    },
+    {
+      "date": "12-20",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "月度经营数据",
+      "priority": "中",
+      "title": "2026年11月国内显卡渠道出货量同比降约56%",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591690.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "消费",
+      "source": "cnBeta（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "货币流动性",
+      "priority": "高",
+      "title": "黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金",
+      "url": "https://wallstreetcn.com/articles/3788542",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI、黄金、银行",
+      "source": "华尔街见闻（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "货币流动性",
+      "priority": "高",
+      "title": "本周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
+      "url": "https://wallstreetcn.com/articles/3788523",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "半导体",
+      "source": "华尔街见闻（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "业绩预告与暴雷",
+      "priority": "中",
+      "title": "OpenAI融资压力加剧 债权人要求缩短贷款期限并加快本金回收",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591686.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "AI、芯片",
+      "source": "cnBeta（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业周期拐点",
+      "priority": "中",
+      "title": "日本零售商圣诞前夕大幅降价：RX 9060 XT 16GB仅售约39800日元 转眼即售罄",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591676.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "全市场",
+      "source": "cnBeta（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "产业重磅事件",
+      "priority": "中",
+      "title": "魅族小方块入网：支持5G搭载Flyme AIOS量产在即",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591660.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "AI",
+      "source": "cnBeta（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业监管调整",
+      "priority": "中",
+      "title": "车还不能自己开名字却叫“完全自动驾驶” 特斯拉在美诉讼受挫",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591658.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "消费",
+      "source": "cnBeta（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业周期拐点",
+      "priority": "中",
+      "title": "存储涨价压力下寻求降本 更多手机厂商评估有无充电器双版本",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591652.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "存储",
+      "source": "cnBeta（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "高",
+      "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”",
+      "url": "https://wallstreetcn.com/articles/3788530",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "产业重磅事件",
+      "priority": "中",
+      "title": "AMD Lux超算正式启用 跻身全球Top500第14",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591644.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "算力",
+      "source": "cnBeta（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "宏观经济数据",
+      "priority": "中",
+      "title": "美國擴大出口管制清單  台灣實體罕見入列",
+      "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "BBC中文·财经（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "并购重组",
+      "priority": "中",
+      "title": "铠侠收购东芝菲律宾SSD组装工厂 强化数据中心固态硬盘供应商地位",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591624.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "全市场",
+      "source": "cnBeta（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "SK海力士称现货价格下跌未传导至合约价格",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591614.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "存储、消费",
+      "source": "cnBeta（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "油价为何大跌？高盛：市场定价已从“地缘风险升级”转向“大规模预期过剩”",
+      "url": "https://wallstreetcn.com/articles/3788528",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日",
+      "url": "https://wallstreetcn.com/articles/3788527",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（12-20）"
+    },
+    {
+      "date": "12-20",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "中",
+      "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
+      "url": "https://wallstreetcn.com/articles/3788521",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "人工智能、AI",
+      "source": "华尔街见闻（12-20）"
     },
     {
       "date": "12-20",
@@ -87,22 +486,6 @@
     },
     {
       "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "产业重磅事件",
-      "priority": "中",
-      "title": "《科学》评出年度十大突破和三大失范 中国科研均上榜",
-      "url": "https://science.caixin.com/2026-12-19/102517235.html",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "AI",
-      "source": "财新·最新(镜像)（12-19）"
-    },
-    {
-      "date": "12-19",
       "region": "国外",
       "timeBucket": "近一周",
       "dim": "二级产业",
@@ -137,69 +520,6 @@
       "date": "12-19",
       "region": "国内",
       "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业监管调整",
-      "priority": "中",
-      "title": "博客园给GEO黑产发文170万篇用于污染AI搜索 被监管机构罚款100万元",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591570.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "AI",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "产业重磅事件",
-      "priority": "低",
-      "title": "马斯克：二手特斯拉价格正上涨 已停产的Model S/X未来或比新车还贵",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591568.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "AI",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "机构持仓与险资",
-      "priority": "中",
-      "title": "王兴持续减持理想汽车：12个交易日套现1.54亿美元",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591566.htm",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业监管调整",
-      "priority": "中",
-      "title": "尊界V800调查结果公布后华为和余承东保持沉默 此前曾喊话“正义可能会迟到，但永远不会缺席”",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591564.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
       "dim": "三级资金面",
       "subDim": "盘面快讯",
       "priority": "中",
@@ -228,37 +548,6 @@
     },
     {
       "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "宏观经济数据",
-      "priority": "中",
-      "title": "美国将中日韩、新马泰、印尼等国47家公司纳入出口管制“实体清单”",
-      "url": "https://www.caixin.com/2026-12-19/102517118.html",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "AI、芯片",
-      "source": "财新·最新(镜像)（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业监管调整",
-      "priority": "中",
-      "title": "【数据图解】充电宝登机政策拟再收紧，新国标下充电宝更贵了",
-      "url": "https://database.caixin.com/2026-12-19/102517062.html",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "消费",
-      "source": "财新·最新(镜像)（12-19）"
-    },
-    {
-      "date": "12-19",
       "region": "国外",
       "timeBucket": "近一周",
       "dim": "二级产业",
@@ -277,51 +566,6 @@
       "date": "12-19",
       "region": "国外",
       "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "龙头产品发布",
-      "priority": "中",
-      "title": "OpenAI将ChatGPT的Skydive功能推向Windows用户 节日期间向Plus套餐免费开放",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591552.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "AI",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "龙头产品发布",
-      "priority": "中",
-      "title": "从气囊、踏板到辅助驾驶 中国汽车这十年究竟召回了什么？",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591550.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "央视披露“尊界V800事件”调查细节",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591540.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "全市场",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
       "dim": "一级宏观",
       "subDim": "全球重大地缘",
       "priority": "中",
@@ -332,52 +576,6 @@
       ],
       "sectors": "AI、银行",
       "source": "华尔街见闻（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业监管调整",
-      "priority": "中",
-      "title": "三部门通报尊界刹车踏板支架断裂",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591534.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "Anthropic前研究员证词：CEO称奥特曼“不是好人”",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591530.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "AI",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "月度经营数据",
-      "priority": "中",
-      "title": "马斯克：我对中国怀有极大敬意",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591520.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "全市场",
-      "source": "cnBeta（12-19）"
     },
     {
       "date": "12-19",
@@ -393,84 +591,6 @@
       ],
       "sectors": "全市场",
       "source": "华尔街见闻（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "产业重磅事件",
-      "priority": "中",
-      "title": "《金融时报》年度人物：Anthropic阿莫代兄妹",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591518.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "人工智能",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "龙头产品发布",
-      "priority": "中",
-      "title": "江淮汽车将召回25321辆尊界汽车 涉及尊界S800、V800、V680三款车型",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591516.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "中",
-      "title": "江淮汽车：经公司初步评估 召回车辆对公司当期经营业绩不产生重大影响",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591512.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业监管调整",
-      "priority": "中",
-      "title": "尊界V800刹车踏板支架断裂调查结果发布后 懂车帝测试负责人发声：“唉”",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591504.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业监管调整",
-      "priority": "中",
-      "title": "尊界V800踏板支架断裂调查结果发布：支架结构强度设计存在问题",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591502.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（12-19）"
     },
     {
       "date": "12-19",
@@ -511,127 +631,6 @@
       "priority": "中",
       "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”",
       "url": "https://wallstreetcn.com/articles/3788491",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "机构持仓与险资",
-      "priority": "中",
-      "title": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平",
-      "url": "https://wallstreetcn.com/articles/3788489",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "全市场",
-      "source": "华尔街见闻（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "产业重磅事件",
-      "priority": "中",
-      "title": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会",
-      "url": "https://wallstreetcn.com/articles/3788443",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "AI",
-      "source": "华尔街见闻（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "重大突发事件",
-      "priority": "中",
-      "title": "江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布",
-      "url": "https://wallstreetcn.com/articles/3788488",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "汽车",
-      "source": "华尔街见闻（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "龙头产品发布",
-      "priority": "中",
-      "title": "OpenAI发布GPT-Live-1.2：支持全双工实时视频 新增普通话音色",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591492.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "AI",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "全球重大地缘",
-      "priority": "中",
-      "title": "Anthropic股价大涨13%连续六日走高 即将纳入纳斯达克100指数",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591490.htm",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "人工智能、AI",
-      "source": "cnBeta（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "顶层政策规划",
-      "priority": "高",
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月19日",
-      "url": "https://wallstreetcn.com/articles/3788478",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "芯片、机器人",
-      "source": "华尔街见闻（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "宏观经济数据",
-      "priority": "高",
-      "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
-      "url": "https://wallstreetcn.com/articles/3788471",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "AI",
-      "source": "华尔街见闻（12-19）"
-    },
-    {
-      "date": "12-19",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "全球重大地缘",
-      "priority": "中",
-      "title": "7.6万亿美元期权到期，标普强势突破7300点！高盛警告：下周一才是真正的考验",
-      "url": "https://wallstreetcn.com/articles/3788476",
       "productLines": [
         "通用"
       ],
