@@ -1,30 +1,167 @@
 {
   "kind": "radar",
-  "asOf": "2026-12-26",
-  "window": "近一月，重点近一周，截至2026-12-26（云端零Key自动版）",
+  "asOf": "2026-12-27",
+  "window": "近一月，重点近一周，截至2026-12-27（云端零Key自动版）",
   "topTopics": [
     {
       "dim": "一级宏观",
-      "title": "三星电子、SK海力士2027年绩效奖金预",
-      "note": "货币流动性方向，关注半导体、芯片、存储，可做联合运营专题（云端自动归纳）"
+      "title": "AI一旦“熄火”美国经济会怎样？德银推演",
+      "note": "货币流动性方向，关注AI、银行，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "二级产业",
-      "title": "【周刊提前读】中国科技公司调整内部架构 ",
-      "note": "产业重磅事件方向，关注人工智能、AI，可做联合运营专题（云端自动归纳）"
+      "title": "GTX1080 Ti老当益壮 借助AI运",
+      "note": "产业重磅事件方向，关注AI，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "三级资金面",
-      "title": "中星微技术科创板IPO获受理，拟募资38",
-      "note": "盘面快讯方向，关注AI、芯片，可做联合运营专题（云端自动归纳）"
+      "title": "理财企稳了吗？",
+      "note": "公募申赎与爆款方向，关注全市场，可做联合运营专题（云端自动归纳）"
     },
     {
       "dim": "四级个股龙头",
-      "title": "Coinbase圣诞被盗、称仅损失“少量",
-      "note": "业绩预告与暴雷方向，关注全市场，可做联合运营专题（云端自动归纳）"
+      "title": "字节发布同质化AI剧治理公告 治理范围内",
+      "note": "龙头产品发布方向，关注AI，可做联合运营专题（云端自动归纳）"
     }
   ],
   "events": [
+    {
+      "date": "12-27",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "产业重磅事件",
+      "priority": "中",
+      "title": "GTX1080 Ti老当益壮 借助AI运行《毁灭战士：黑暗时代》",
+      "url": "https://www.cnbeta.com.tw/articles/game/1592740.htm",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "AI",
+      "source": "cnBeta（12-27）"
+    },
+    {
+      "date": "12-26",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "宏观经济数据",
+      "priority": "低",
+      "title": "威刚董事长：美国芯片管制或反噬自身 中国受影响有限",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592724.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI、芯片",
+      "source": "cnBeta（12-26）"
+    },
+    {
+      "date": "12-26",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "三级资金面",
+      "subDim": "公募申赎与爆款",
+      "priority": "中",
+      "title": "理财企稳了吗？",
+      "url": "https://wallstreetcn.com/articles/3788977",
+      "productLines": [
+        "指数增强"
+      ],
+      "sectors": "全市场",
+      "source": "华尔街见闻（12-26）"
+    },
+    {
+      "date": "12-26",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "二级产业",
+      "subDim": "行业周期拐点",
+      "priority": "低",
+      "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
+      "url": "https://wallstreetcn.com/articles/3788975",
+      "productLines": [
+        "主动权益",
+        "指数增强"
+      ],
+      "sectors": "存储、银行",
+      "source": "华尔街见闻（12-26）"
+    },
+    {
+      "date": "12-26",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "全球重大地缘",
+      "priority": "低",
+      "title": "韩国海关疑遭AI黑客入侵 86万旅客信息或外泄",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592700.htm",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "人工智能、AI",
+      "source": "cnBeta（12-26）"
+    },
+    {
+      "date": "12-26",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "货币流动性",
+      "priority": "高",
+      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+      "url": "https://wallstreetcn.com/articles/3788972",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "AI、银行",
+      "source": "华尔街见闻（12-26）"
+    },
+    {
+      "date": "12-26",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "龙头产品发布",
+      "priority": "中",
+      "title": "字节发布同质化AI剧治理公告 治理范围内账号将被限制当月AI短剧上传数量",
+      "url": "https://www.cnbeta.com.tw/articles/movie/1592680.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "AI",
+      "source": "cnBeta（12-26）"
+    },
+    {
+      "date": "12-26",
+      "region": "国内",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "货币流动性",
+      "priority": "高",
+      "title": "央行出台多用途预付卡发行与受理新规 核心变化是什么？",
+      "url": "https://finance.caixin.com/2026-12-26/102519244.html",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "财新·最新(镜像)（12-26）"
+    },
+    {
+      "date": "12-26",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "业绩预告与暴雷",
+      "priority": "中",
+      "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592670.htm",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "全市场",
+      "source": "cnBeta（12-26）"
+    },
     {
       "date": "12-26",
       "region": "国外",
@@ -39,6 +176,21 @@
       ],
       "sectors": "全市场",
       "source": "财新·最新(镜像)（12-26）"
+    },
+    {
+      "date": "12-26",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "一级宏观",
+      "subDim": "宏观经济数据",
+      "priority": "中",
+      "title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+      "url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+      "productLines": [
+        "通用"
+      ],
+      "sectors": "全市场",
+      "source": "BBC中文·财经（12-26）"
     },
     {
       "date": "12-26",
@@ -63,60 +215,44 @@
       "dim": "一级宏观",
       "subDim": "货币流动性",
       "priority": "中",
-      "title": "【周刊提前读】险企下调分红险收益率 长久期资金面临配置挑战",
-      "url": "https://database.caixin.com/2026-12-26/102519134.html",
+      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+      "url": "https://wallstreetcn.com/articles/3788913",
       "productLines": [
         "通用"
       ],
-      "sectors": "银行、保险",
-      "source": "财新·最新(镜像)（12-26）"
+      "sectors": "AI、算力、券商、通信",
+      "source": "华尔街见闻（12-26）"
     },
     {
       "date": "12-26",
-      "region": "国内",
+      "region": "国外",
+      "timeBucket": "近一周",
+      "dim": "四级个股龙头",
+      "subDim": "月度经营数据",
+      "priority": "中",
+      "title": "明年美国电力行业会如何？盯着SpaceX就行了",
+      "url": "https://wallstreetcn.com/articles/3788965",
+      "productLines": [
+        "主动权益"
+      ],
+      "sectors": "AI、算力、电力",
+      "source": "华尔街见闻（12-26）"
+    },
+    {
+      "date": "12-26",
+      "region": "国外",
       "timeBucket": "近一周",
       "dim": "二级产业",
-      "subDim": "行业周期拐点",
+      "subDim": "产业重磅事件",
       "priority": "中",
-      "title": "【周刊提前读】应对资金沉淀难题 养老机构探索床位收费权质押贷款",
-      "url": "https://database.caixin.com/2026-12-26/102519132.html",
+      "title": "载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破",
+      "url": "https://wallstreetcn.com/articles/3788966",
       "productLines": [
         "主动权益",
         "指数增强"
       ],
-      "sectors": "银行",
-      "source": "财新·最新(镜像)（12-26）"
-    },
-    {
-      "date": "12-26",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "顶层产业扶持政策",
-      "priority": "中",
-      "title": "财新闻｜足协公示“青少年励志计划”拟补贴球员30人名单：徐彬、王博豪、万项在列",
-      "url": "https://mini.caixin.com/2026-12-26/102519129.html",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（12-26）"
-    },
-    {
-      "date": "12-26",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "高",
-      "title": "三星电子、SK海力士2027年绩效奖金预计超3000亿元 人均超250万元",
-      "url": "https://www.caixin.com/2026-12-26/102519122.html",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "半导体、芯片、存储",
-      "source": "财新·最新(镜像)（12-26）"
+      "sectors": "人工智能、AI",
+      "source": "华尔街见闻（12-26）"
     },
     {
       "date": "12-26",
@@ -256,51 +392,6 @@
     },
     {
       "date": "12-25",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "高",
-      "title": "央行：完善资本市场稳市机制 提供充足流动性保障",
-      "url": "https://finance.caixin.com/2026-12-25/102519107.html",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "全市场",
-      "source": "财新·最新(镜像)（12-25）"
-    },
-    {
-      "date": "12-25",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "机构持仓与险资",
-      "priority": "中",
-      "title": "小鹏集团副董事长减持200万股 所得资金投向公司机器人业务",
-      "url": "https://www.caixin.com/2026-12-25/102519102.html",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "机器人",
-      "source": "财新·最新(镜像)（12-25）"
-    },
-    {
-      "date": "12-25",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "全球重大地缘",
-      "priority": "中",
-      "title": "下周前瞻：美加关税战再起；美国新一届国会启幕",
-      "url": "https://china.caixin.com/2026-12-25/102519094.html",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "银行",
-      "source": "财新·最新(镜像)（12-25）"
-    },
-    {
-      "date": "12-25",
       "region": "国外",
       "timeBucket": "近一周",
       "dim": "一级宏观",
@@ -312,21 +403,6 @@
         "通用"
       ],
       "sectors": "AI",
-      "source": "华尔街见闻（12-25）"
-    },
-    {
-      "date": "12-25",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "货币流动性",
-      "priority": "中",
-      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
-      "url": "https://wallstreetcn.com/articles/3788913",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "AI、算力、券商、通信",
       "source": "华尔街见闻（12-25）"
     },
     {
@@ -554,83 +630,6 @@
         "主动权益"
       ],
       "sectors": "银行",
-      "source": "华尔街见闻（12-25）"
-    },
-    {
-      "date": "12-25",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "行业周期拐点",
-      "priority": "低",
-      "title": "系统改造等不起！金融业或率先启动抗量子密码迁移",
-      "url": "https://wallstreetcn.com/articles/3788904",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "量子",
-      "source": "华尔街见闻（12-25）"
-    },
-    {
-      "date": "12-25",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "三级资金面",
-      "subDim": "盘面快讯",
-      "priority": "中",
-      "title": "A股三大股指集体收跌，创业板跌超2%，中际旭创再创年内新低，大金融、稀土、网安逆势拉升",
-      "url": "https://wallstreetcn.com/articles/3788878",
-      "productLines": [
-        "指数增强"
-      ],
-      "sectors": "AI、军工、银行、券商",
-      "source": "华尔街见闻（12-25）"
-    },
-    {
-      "date": "12-25",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "二级产业",
-      "subDim": "产业重磅事件",
-      "priority": "中",
-      "title": "上海出租车可按网约车规则计价 实现市场化突破",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592588.htm",
-      "productLines": [
-        "主动权益",
-        "指数增强"
-      ],
-      "sectors": "汽车",
-      "source": "cnBeta（12-25）"
-    },
-    {
-      "date": "12-25",
-      "region": "国外",
-      "timeBucket": "近一周",
-      "dim": "四级个股龙头",
-      "subDim": "业绩预告与暴雷",
-      "priority": "低",
-      "title": "3家国防供应商遭入侵 AI冒充美空军上校注册国防部账号",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592582.htm",
-      "productLines": [
-        "主动权益"
-      ],
-      "sectors": "AI",
-      "source": "cnBeta（12-25）"
-    },
-    {
-      "date": "12-25",
-      "region": "国内",
-      "timeBucket": "近一周",
-      "dim": "一级宏观",
-      "subDim": "宏观经济数据",
-      "priority": "高",
-      "title": "外需增长换挡、内需修复接棒，AI投资与产业升级打开新空间......十大券商展望2027中国经济",
-      "url": "https://wallstreetcn.com/articles/3788843",
-      "productLines": [
-        "通用"
-      ],
-      "sectors": "AI、券商",
       "source": "华尔街见闻（12-25）"
     }
   ]
